@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #141414;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dashboard {
+  width: 500px;
+  background-color: #1f1f1f;
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(229, 9, 20, 0.4);
+}
+
+.logo {
+  text-align: center;
+  color: #e50914;
+  margin-bottom: 10px;
+}
+
+.dashboard h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.details h3 {
+  margin: 12px 0;
+}
+
+.status-active {
+  color: #4caf50;
+  font-weight: bold;
+}
+
+.status-paused {
+  color: orange;
+  font-weight: bold;
+}
+
+.message {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.success {
+  color: #4caf50;
+}
+
+.error {
+  color: orange;
+}
+
+.features {
+  margin-top: 15px;
+}
+
+.features h4 {
+  margin-bottom: 10px;
+  color: #e50914;
+}
+
+.features ul {
+  padding-left: 20px;
+}
+
+.features li {
+  margin: 8px 0;
+}
+
+.premium h4 {
+  color: gold;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+button {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.upgrade-btn {
+  background-color: #e50914;
+}
+
+.pause-btn {
+  background-color: #ff9800;
+}
+
+.resume-btn {
+  background-color: #4caf50;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
